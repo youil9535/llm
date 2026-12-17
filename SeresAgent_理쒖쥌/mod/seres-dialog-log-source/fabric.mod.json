@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "seres_dialog_log",
+  "version": "0.1.0",
+  "name": "Seres Dialog Log",
+  "description": "NPC 대화창의 제목, 대사, 버튼 글자를 SeresAgent 기록 폴더에 저장합니다. 대화창만 읽고 채팅은 기록하지 않습니다.",
+  "environment": "client",
+  "entrypoints": { "client": ["online.seres.dialoglog.DialogLog"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=1.21.6",
+    "fabric-screen-api-v1": "*"
+  }
+}

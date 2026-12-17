@@ -1,0 +1,6 @@
+streamlit>=1.37
+langchain-core
+langchain-community
+langchain-ollama>=0.3.6
+langchain-text-splitters
+faiss-cpu

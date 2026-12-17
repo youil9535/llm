@@ -1,0 +1,13 @@
+seres-dialog-log : NPC 대화창 기록 모드 (직접 만든 추가 모드)
+
+하는 일
+- 마인크래프트 1.21.6부터 생긴 '대화창(Dialog)'이 열리면 제목(NPC 이름), 대사, 버튼 글자를 읽어서
+  SeresAgent 기록 폴더의 events 안에 dialog-....jsonl 로 한 줄씩 저장한다. (kind = dialog_text)
+- 대화창만 읽는다. 채팅, 입력창은 읽지 않고, 서버에 아무것도 보내지 않는다.
+- SeresAgent 모드(seresagent-fabric)는 고치지 않았다. 따로 넣는 모드다.
+
+빌드 (Java 21)
+  javac --release 21 -proc:none -encoding UTF-8 -cp "client-intermediary.jar;fabric-loader-0.20.1.jar;fabric-screen-api-v1.jar;fabric-api-base.jar" -d out DialogLog.java
+  out 폴더 + fabric.mod.json 을 zip으로 묶고 확장자를 .jar로
+  client-intermediary.jar 위치: 인스턴스\minecraft\.fabric\remappedJars\minecraft-1.21.11-0.20.1\
+  fabric-screen-api-v1, fabric-api-base 는 fabric-api jar 안 META-INF/jars 에 들어 있음
